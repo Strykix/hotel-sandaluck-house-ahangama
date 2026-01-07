@@ -1,0 +1,176 @@
+{
+  "siteSettings": {
+    "name": "Sandaluck House Ahangama",
+    "tagline": "Your escape in Ahangama, Sri Lanka",
+    "contact": {
+      "phone": "077 935 1699",
+      "whatsapp": "0779351699",
+      "email": "info@sandaluck-house-ahangama.com",
+      "address": "No.16 ,kotegoda ,raberwatta, Ahangama 80650, Sri Lanka"
+    },
+    "booking": {
+      "url": "https://www.booking.com/searchresults.html?ss=Sandaluck+House+Ahangama+Ahangama+Sri+Lanka",
+      "buttonText": "Book Now"
+    },
+    "social": {
+      "instagram": "",
+      "googleMaps": "https://maps.google.com/?cid=12524944421020421652&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    },
+    "seo": {
+      "title": "Sandaluck House Ahangama | Beachfront Hotel in Ahangama, Sri Lanka",
+      "description": "Experience paradise at Sandaluck House Ahangama. Steps from the beach Ahangama, Sri Lanka. Perfect for surfers and beach lovers."
+    },
+    "mainImage": "/images/hotel/photo-01.jpg"
+  },
+  "homepage": {
+    "hero": {
+      "title": "Welcome to Sandaluck House Ahangama",
+      "subtitle": "Your beachfront escape in Ahangama",
+      "ctaText": "Book Your Stay",
+      "ctaUrl": "https://www.booking.com/searchresults.html?ss=Sandaluck+House+Ahangama+Ahangama+Sri+Lanka",
+      "backgroundImage": "/images/hotel/photo-01.jpg"
+    },
+    "about": {
+      "title": "About Us",
+      "description": "Nestled along the beautiful coast of Ahangama, Sandaluck House Ahangama offers an unforgettable experience in Sri Lanka's southern coast. Whether you're here for world-class surf breaks or simply to unwind by the ocean, we provide the perfect blend of comfort and authentic Sri Lankan hospitality.",
+      "image": "/images/hotel/photo-02.jpg"
+    },
+    "features": [
+      {
+        "title": "Beachfront Location",
+        "description": "Steps away from pristine sandy beaches",
+        "icon": "location"
+      },
+      {
+        "title": "Local Experience",
+        "description": "Immerse yourself in authentic Sri Lankan culture and cuisine",
+        "icon": "culture"
+      },
+      {
+        "title": "Surf Paradise",
+        "description": "Access to world-renowned surf breaks",
+        "icon": "surf"
+      }
+    ],
+    "gallery": {
+      "title": "Gallery",
+      "subtitle": "Discover our paradise",
+      "images": [
+        {
+          "src": "/images/hotel/photo-01.jpg",
+          "alt": "Sandaluck House Ahangama - Photo 1",
+          "caption": "Sandaluck House Ahangama"
+        },
+        {
+          "src": "/images/hotel/photo-02.jpg",
+          "alt": "Sandaluck House Ahangama - Photo 2",
+          "caption": "Sandaluck House Ahangama - Vue 2"
+        },
+        {
+          "src": "/images/hotel/photo-03.jpg",
+          "alt": "Sandaluck House Ahangama - Photo 3",
+          "caption": "Sandaluck House Ahangama - Vue 3"
+        },
+        {
+          "src": "/images/hotel/photo-04.jpg",
+          "alt": "Sandaluck House Ahangama - Photo 4",
+          "caption": "Sandaluck House Ahangama - Vue 4"
+        },
+        {
+          "src": "/images/hotel/photo-05.jpg",
+          "alt": "Sandaluck House Ahangama - Photo 5",
+          "caption": "Sandaluck House Ahangama - Vue 5"
+        },
+        {
+          "src": "/images/hotel/photo-06.jpg",
+          "alt": "Sandaluck House Ahangama - Photo 6",
+          "caption": "Sandaluck House Ahangama - Vue 6"
+        },
+        {
+          "src": "/images/hotel/photo-07.jpg",
+          "alt": "Sandaluck House Ahangama - Photo 7",
+          "caption": "Sandaluck House Ahangama - Vue 7"
+        },
+        {
+          "src": "/images/hotel/photo-08.jpg",
+          "alt": "Sandaluck House Ahangama - Photo 8",
+          "caption": "Sandaluck House Ahangama - Vue 8"
+        },
+        {
+          "src": "/images/hotel/photo-09.jpg",
+          "alt": "Sandaluck House Ahangama - Photo 9",
+          "caption": "Sandaluck House Ahangama - Vue 9"
+        },
+        {
+          "src": "/images/hotel/photo-10.jpg",
+          "alt": "Sandaluck House Ahangama - Photo 10",
+          "caption": "Sandaluck House Ahangama - Vue 10"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready for Paradise?",
+      "description": "Book your stay at Sandaluck House Ahangama and discover the magic of Ahangama.",
+      "buttonText": "Check Availability",
+      "buttonUrl": "https://www.booking.com/searchresults.html?ss=Sandaluck+House+Ahangama+Ahangama+Sri+Lanka",
+      "backgroundImage": "/images/hotel/photo-10.jpg"
+    }
+  },
+  "footer": {
+    "copyright": "2026 Sandaluck House Ahangama. All rights reserved.",
+    "address": "No.16 ,kotegoda ,raberwatta, Ahangama 80650, Sri Lanka",
+    "phone": "077 935 1699"
+  },
+  "gallery": [
+    {
+      "src": "/images/hotel/photo-01.jpg",
+      "alt": "Sandaluck House Ahangama - Photo 1",
+      "caption": "Sandaluck House Ahangama"
+    },
+    {
+      "src": "/images/hotel/photo-02.jpg",
+      "alt": "Sandaluck House Ahangama - Photo 2",
+      "caption": "Sandaluck House Ahangama - Vue 2"
+    },
+    {
+      "src": "/images/hotel/photo-03.jpg",
+      "alt": "Sandaluck House Ahangama - Photo 3",
+      "caption": "Sandaluck House Ahangama - Vue 3"
+    },
+    {
+      "src": "/images/hotel/photo-04.jpg",
+      "alt": "Sandaluck House Ahangama - Photo 4",
+      "caption": "Sandaluck House Ahangama - Vue 4"
+    },
+    {
+      "src": "/images/hotel/photo-05.jpg",
+      "alt": "Sandaluck House Ahangama - Photo 5",
+      "caption": "Sandaluck House Ahangama - Vue 5"
+    },
+    {
+      "src": "/images/hotel/photo-06.jpg",
+      "alt": "Sandaluck House Ahangama - Photo 6",
+      "caption": "Sandaluck House Ahangama - Vue 6"
+    },
+    {
+      "src": "/images/hotel/photo-07.jpg",
+      "alt": "Sandaluck House Ahangama - Photo 7",
+      "caption": "Sandaluck House Ahangama - Vue 7"
+    },
+    {
+      "src": "/images/hotel/photo-08.jpg",
+      "alt": "Sandaluck House Ahangama - Photo 8",
+      "caption": "Sandaluck House Ahangama - Vue 8"
+    },
+    {
+      "src": "/images/hotel/photo-09.jpg",
+      "alt": "Sandaluck House Ahangama - Photo 9",
+      "caption": "Sandaluck House Ahangama - Vue 9"
+    },
+    {
+      "src": "/images/hotel/photo-10.jpg",
+      "alt": "Sandaluck House Ahangama - Photo 10",
+      "caption": "Sandaluck House Ahangama - Vue 10"
+    }
+  ]
+}
